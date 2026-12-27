@@ -74,8 +74,8 @@ svg { display: block; }
 .profile-links svg { width: 15px; height: 15px; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; }
 .external-mark { font-size: 13px; }
 
-/* Featured asymmetric layout */
-.featured-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 15px; align-items: stretch; }
+/* Featured projects: three peer cards */
+.featured-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto; gap: 15px; align-items: stretch; }
 .project-card { min-width: 0; overflow: hidden; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
 .project-earth { grid-row: 1 / span 2; }
 .project-art { position: relative; overflow: hidden; isolation: isolate; flex: none; }
@@ -184,7 +184,7 @@ svg { display: block; }
 /* Tablet */
 @media (max-width: 900px) {
   .site-wrap { width: min(var(--page), calc(100% - 36px)); }
-  .featured-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .featured-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
   .art-earth { min-height: 205px; }
   .earth-content { padding: 20px; }
   .earth-content h3 { font-size: 23px; }
@@ -338,4 +338,13 @@ svg { display: block; }
 @media(max-width:420px) {
   .hold-summary .archive-summary-action { padding:7px 9px; }
   .hold-summary .archive-summary-action svg { width:13px; height:13px; }
+}
+
+/* Explicit featured and hold geometry — independent of archived original classes. */
+.featured-grid > .project-card { grid-column:auto; grid-row:auto; }
+.featured-grid > .project-card .project-art { flex:0 0 auto; }
+.featured-grid > .project-card .project-content { min-height:175px; }
+.featured-grid .button { white-space:nowrap; }
+@media (max-width:680px) {
+  .featured-grid > .project-card .project-content { min-height:0; }
 }
