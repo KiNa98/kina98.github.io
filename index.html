@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="서상혁의 콘텐츠·시나리오·게임 시스템 기획 포트폴리오. Project EARTH RE:BUILDING, PROJECT ORDINAL, 학원도시의 안 죽는 혈기사 및 이전 작업을 소개합니다.">
+  <meta name="description" content="서상혁의 콘텐츠·시나리오·게임 시스템 기획 포트폴리오. PROJECT ORDINAL, 학원도시의 안 죽는 적기사, 가로수길의 이상현상 및 이전 작업을 소개합니다.">
   <meta name="theme-color" content="#f5f7f8">
   <title>서상혁 | 콘텐츠·시나리오 기획 포트폴리오</title>
   <link rel="stylesheet" href="style.css">
@@ -18,6 +18,7 @@
       </a>
       <nav class="top-nav" aria-label="주요 메뉴">
         <a href="#projects">PROJECTS</a>
+        <a href="#on-hold">ON HOLD</a>
         <a href="#archive">ARCHIVE</a>
         <a href="#about">ABOUT</a>
       </nav>
@@ -43,7 +44,7 @@
             <ul class="skill-tags" aria-label="핵심 역량">
               <li>세계관 설계</li><li>시나리오 기획</li><li>게임 시스템 기획</li><li>콘텐츠 구현</li>
             </ul>
-            <div class="profile-links" aria-label="연락처와 지원 문서">
+            <div class="profile-links" aria-label="연락처와 지원 문서 및 리뷰 사이트">
               <!-- 이메일 주소는 링크 없이 텍스트로 표시합니다. -->
               <span class="profile-email">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
@@ -60,13 +61,17 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v6h5M10 14h6M10 18h6"/></svg>
                 자기소개서 <span class="external-mark" aria-hidden="true">↗</span>
               </a>
+              <a class="review-link" href="https://kina98.github.io/review/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 14h8M8 17h5"/><path d="M8 3v5M16 3v5"/></svg>
+                리뷰 아카이브 <span class="external-mark" aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
         </div>
       </section>
 
       <!-- =========================================================
-           2. FEATURED — 데스크톱에서 ㅑ자형 배치
+           2. FEATURED — 데스크톱에서 3열 균등 배치
            새로운 프로젝트 이미지를 추가하려면 CSS .project-art 수정
       ========================================================== -->
       <section id="projects" class="featured-section" aria-labelledby="featured-title">
@@ -75,54 +80,14 @@
             <p class="eyebrow">RECENT & ONGOING</p>
             <h2 id="featured-title">FEATURED PROJECTS</h2>
           </div>
-          <p class="section-aside">현재 진행 중인 주요 프로젝트</p>
+          <p class="section-aside">주요 프로젝트 및 제작 사례</p>
         </div>
 
         <div class="featured-grid">
-          <!-- LEFT / EARTH RE:BUILDING -->
-          <article class="project-card project-earth" aria-labelledby="earth-title">
-            <div class="project-art art-earth" aria-hidden="true">
-              <span class="art-index">01 / FLAGSHIP</span>
-              <svg class="art-svg earth-svg" viewBox="0 0 700 350" preserveAspectRatio="xMidYMid meet" focusable="false">
-                <defs>
-                  <linearGradient id="earthHorizon" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#7bb2a5" stop-opacity=".15"/>
-                    <stop offset="1" stop-color="#174e53" stop-opacity=".22"/>
-                  </linearGradient>
-                </defs>
-                <circle cx="510" cy="108" r="97" fill="none" stroke="#c7e5d9" stroke-opacity=".46" stroke-width="1.5"/>
-                <circle cx="510" cy="108" r="75" fill="none" stroke="#c7e5d9" stroke-opacity=".2"/>
-                <ellipse cx="510" cy="108" rx="154" ry="45" fill="none" stroke="#c7e5d9" stroke-opacity=".34" transform="rotate(-18 510 108)"/>
-                <path d="M0 275h700V350H0Z" fill="url(#earthHorizon)"/>
-                <path d="M10 283v-66h38v66m10 0V170h53v113m9 0v-38h31v38m10 0V190h46v93m13 0V144h65v139m13 0V225h41v58m8 0V188h51v95m8 0V122h74v161m14 0V201h49v82m7 0v-76h35v76m15 0v-118h56v118" fill="none" stroke="#ddf0ea" stroke-opacity=".54" stroke-width="2" stroke-linejoin="round"/>
-                <path d="M0 284h700M0 316h700M47 284l-13 66m112-66-7 66m119-66 2 66m124-66 12 66m100-66 16 66m103-66 29 66" stroke="#d4e9e2" stroke-opacity=".24" fill="none"/>
-                <path d="M120 224c75-42 118-18 170-67 50-46 102-41 155-20" stroke="#d1e7db" stroke-opacity=".28" stroke-width="2" stroke-dasharray="5 10" fill="none"/>
-              </svg>
-              <span class="art-caption">A WORLD STILL IN MOTION</span>
-            </div>
-            <div class="project-content earth-content">
-              <p class="project-kicker">SHARED WORLD · CONTENT DESIGN</p>
-              <h3 id="earth-title">Project EARTH RE:BUILDING</h3>
-              <p class="project-description">외계 침공 이후 급격한 변화를 겪은 지구를 배경으로, 공통 SF 세계관과 콘텐츠 웹사이트를 구축하고 서로 다른 두 게임 기획으로 확장한 프로젝트입니다.</p>
-              <ul class="project-tags" aria-label="프로젝트 주요 역량">
-                <li>세계관 설계</li><li>콘텐츠 구현</li><li>게임 기획</li>
-              </ul>
-              <div class="project-actions">
-                <button class="button button-primary" type="button" id="open-earth-docs" aria-haspopup="dialog" aria-controls="earth-docs-dialog">
-                  기획서 보기 <span aria-hidden="true">↗</span>
-                </button>
-                <a class="button button-outline" href="https://kina98.github.io/EARTH-RE-BUILDING/"
-                   target="_blank" rel="noopener noreferrer">
-                  콘텐츠 사이트 <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- RIGHT TOP / ORDINAL -->
+          <!-- 01 / ORDINAL -->
           <article class="project-card project-small project-ordinal" aria-labelledby="ordinal-title">
             <div class="project-art art-ordinal" aria-hidden="true">
-              <span class="art-index">02 / GAME SYSTEM</span>
+              <span class="art-index">01 / GAME SYSTEM</span>
               <svg class="art-svg ordinal-svg" viewBox="0 0 430 140" focusable="false">
                 <g fill="none" stroke="#f7d7c7" stroke-width="1.5" stroke-opacity=".6">
                   <rect x="245" y="-22" width="91" height="136" rx="10" transform="rotate(-22 245 -22)"/>
@@ -144,10 +109,10 @@
             </div>
           </article>
 
-          <!-- RIGHT BOTTOM / WEB NOVEL -->
+          <!-- 02 / WEB NOVEL -->
           <article class="project-card project-small project-novel" aria-labelledby="novel-title">
             <div class="project-art art-novel" aria-hidden="true">
-              <span class="art-index">03 / ORIGINAL FICTION</span>
+              <span class="art-index">02 / ORIGINAL FICTION</span>
               <svg class="art-svg novel-svg" viewBox="0 0 430 140" focusable="false">
                 <g fill="none" stroke="#e7dff6" stroke-width="1.5" stroke-opacity=".6">
                   <path d="M224 120V67h26V47l36-30 36 30v20h26v53"/>
@@ -164,11 +129,65 @@
               <p class="project-description">웹소설 집필을 위해 마법 체계와 지역별 문화·정치·산업, 캐릭터 서사를 구축한 오리지널 판타지 세계관 기획입니다.</p>
               <div class="project-actions">
                 <a class="button button-outline" href="https://drive.google.com/file/d/1CKETXohkIDDCK6vUFXA81zI7hSUmvmwf/view?usp=drive_link"
-                   target="_blank" rel="noopener noreferrer">기획서 보기 <span aria-hidden="true">↗</span></a>
+                   target="_blank" rel="noopener noreferrer">세계관 기획서 <span aria-hidden="true">↗</span></a>
+                <a class="button button-outline" href="https://drive.google.com/file/d/1j2eMaCDh_hXBW0TKkL-_a6DAQkQ3RisP/view?usp=drivesdk"
+                   target="_blank" rel="noopener noreferrer">맛보기 시나리오 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 / ORIGINAL SHORT SCENARIO -->
+          <article class="project-card project-small project-scenario" aria-labelledby="scenario-title">
+            <div class="project-art art-scenario" aria-hidden="true">
+              <span class="art-index">03 / SHORT SCENARIO</span>
+              <div class="scenario-path"></div>
+            </div>
+            <div class="project-content">
+              <p class="project-kicker">SHORT SCENARIO · NARRATIVE DESIGN</p>
+              <h3 id="scenario-title">가로수길의 이상현상</h3>
+              <p class="project-description">일상 속 이상현상을 소재로 캐릭터 관계와 사건을 설계한 단편 시나리오입니다. 원문, 대본과 게임 연출 스크립트까지 구성했습니다.</p>
+              <div class="project-actions">
+                <a class="button button-outline" href="https://drive.google.com/file/d/1LqrjADUrf8e6WeSDMC8tdlV4hOupByvs/view?usp=drivesdk"
+                   target="_blank" rel="noopener noreferrer">기획서·시나리오 <span aria-hidden="true">↗</span></a>
+                <a class="button button-outline" href="https://drive.google.com/file/d/1u2RK8yVJqNrhX_D8kVLlei47nANhyePl/view?usp=drivesdk"
+                   target="_blank" rel="noopener noreferrer">연출 스크립트 <span aria-hidden="true">↗</span></a>
               </div>
             </div>
           </article>
         </div>
+      </section>
+
+      <!-- ON HOLD — 별도 보류 프로젝트. ARCHIVE의 접기/펼치기 구조 유지 -->
+      <section id="on-hold" class="hold-section" aria-labelledby="hold-heading">
+        <details class="archive-container hold-container" id="hold-container">
+          <summary class="archive-summary hold-summary">
+            <span class="archive-summary-main">
+              <span class="eyebrow">ON HOLD · 보류 프로젝트</span>
+              <span class="archive-title" id="hold-heading">Project EARTH RE:BUILDING</span>
+              <span class="archive-subtitle">공통 SF 세계관 · 콘텐츠 웹사이트 · 게임 기획</span>
+            </span>
+            <span class="archive-summary-action">
+              <span class="archive-closed-label">펼쳐 보기</span>
+              <span class="archive-open-label">접기</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <div class="hold-content">
+            <div class="hold-copy">
+              <h3>공통 세계관 및 콘텐츠 기획</h3>
+              <p>외계 침공 이후 급격한 변화를 겪은 지구를 배경으로, 공통 SF 세계관과 콘텐츠 웹사이트를 구축하고 서로 다른 두 게임 기획으로 확장한 프로젝트입니다.</p>
+              <ul class="project-tags" aria-label="프로젝트 주요 역량">
+                <li>세계관 설계</li><li>콘텐츠 구현</li><li>게임 기획</li>
+              </ul>
+            </div>
+            <div class="hold-actions">
+              <button class="button button-primary" type="button" id="open-earth-docs" aria-haspopup="dialog" aria-controls="earth-docs-dialog">
+                기획서 모음 <span aria-hidden="true">↗</span>
+              </button>
+              <a class="button button-outline" href="https://kina98.github.io/EARTH-RE-BUILDING/" target="_blank" rel="noopener noreferrer">콘텐츠 사이트 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </details>
       </section>
 
       <!-- =========================================================
@@ -347,11 +366,24 @@
       <div>
         <p class="eyebrow">PROJECT DOCUMENTS</p>
         <h2 id="earth-dialog-title">Project EARTH RE:BUILDING</h2>
-        <p id="earth-dialog-description">공통 기획 3개 분야와 하위 게임 2개 프로젝트의 문서 목록입니다.</p>
+        <p id="earth-dialog-description">보류 중인 프로젝트의 공개 자료와 제작 과정입니다.</p>
       </div>
       <button type="button" class="dialog-close" id="close-earth-docs" aria-label="문서 목록 닫기">×</button>
     </div>
     <div class="dialog-scroll">
+      <p class="dialog-group-heading">공개 자료</p>
+      <div class="docs-list">
+        <div class="docs-item">
+          <div><strong>WORLD</strong><p>공개 세계관 설정 및 콘텐츠 아카이브</p></div>
+          <a class="doc-open" href="https://kina98.github.io/EARTH-RE-BUILDING/archive.html" target="_blank" rel="noopener noreferrer">세계관 열람 ↗</a>
+        </div>
+        <div class="docs-item">
+          <div><strong>PROCESS</strong><p>기획 발전 과정 · 주요 설계 변경 사례</p></div>
+          <a class="doc-open" href="assets/docs/earth-rebuilding-design-process.pdf" target="_blank" rel="noopener noreferrer">개발 과정 PDF ↗</a>
+        </div>
+      </div>
+      <!-- 기존 계획 항목은 공개 페이지에서 실행 불가. 재개 시 template 내용을 편집해 복구 가능. -->
+      <template id="earth-planned-docs">
       <p class="dialog-group-heading">COMMON DOCUMENTS</p>
       <div class="docs-list">
         <div class="docs-item"><div><strong>WORLD</strong><p>세계관 소개서 · 공용 설정 백과</p></div><span class="doc-state">공개본 편집 중</span></div>
@@ -363,6 +395,7 @@
         <div class="docs-item"><div><strong>ARGO NOTE</strong><p>장거리 취재 · 이동 · 기사 작성</p></div><span class="doc-state">기획서 준비 중</span></div>
         <div class="docs-item"><div><strong>EAST CITY</strong><p>도시 생활 · 탐색 · 지역 복구</p></div><span class="doc-state">기획서 준비 중</span></div>
       </div>
+      </template>
       <div class="legacy-docs">
         <strong>기존 공개 자료</strong>
         <p>아래는 이전 PROJECT ARGO NOTE 기준 자료입니다. 최신 EARTH RE:BUILDING의 확정 기획서와는 구분해 주세요.</p>
